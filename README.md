@@ -29,59 +29,20 @@ To build a C program that prints integer, float,character, and string literals o
 #include <stdio.h>
 
 int main() {
-    // 1. Integer Literals
-    int decimalLit = 42;          // Base 10 (standard)
-    int octalLit = 052;           // Base 8 (starts with 0) -> equals 42 in decimal
-    int hexLit = 0x2A;            // Base 16 (starts with 0x) -> equals 42 in decimal
-    unsigned int unsignedLit = 100U; // 'U' suffix for unsigned
-    long longLit = 100000L;       // 'L' suffix for long
-
-    printf("--- Integer Literals ---\n");
-    printf("Decimal: %d\n", decimalLit);
-    printf("Octal (052 in decimal): %d\n", octalLit);
-    printf("Hexadecimal (0x2A in decimal): %d\n", hexLit);
-    printf("Unsigned: %u\n", unsignedLit);
-    printf("Long: %ld\n\n", longLit);
-
-    // 2. Floating-Point Literals
-    double standardFloat = 3.14159;   // Default is double precision
-    float singleFloat = 2.718f;       // 'f' suffix for single-precision float
-    double scientificLit = 1.5e4;     // Scientific notation (1.5 * 10^4 = 15000.0)
-
-    printf("--- Floating-Point Literals ---\n");
-    printf("Double (default): %lf\n", standardFloat);
-    printf("Float (with 'f' suffix): %.3f\n", singleFloat);
-    printf("Scientific notation (1.5e4): %.1lf\n\n", scientificLit);
-
-    // 3. Character Literals (enclosed in single quotes)
-    char letterLit = 'A';             // Standard character
-    char digitLit = '7';              // Digit as a character (ASCII 55)
-    char newlineLit = '\n';           // Escape sequence for newline
-    char tabLit = '\t';               // Escape sequence for horizontal tab
-
-    printf("--- Character Literals ---\n");
-    printf("Letter: %c (ASCII: %d)\n", letterLit, letterLit);
-    printf("Digit char: %c (ASCII: %d)\n", digitLit, digitLit);
-    printf("Tab escape sequence:%cIndented text%c", tabLit, newlineLit);
-    printf("\n");
-
-    // 4. String Literals (enclosed in double quotes, automatically null-terminated '\0')
-    char greeting[] = "Hello, World!";
-    const char *multiPart = "Adjacent string literals "
-                            "are automatically concatenated by the compiler.";
-
-    printf("--- String Literals ---\n");
-    printf("Greeting: %s\n", greeting);
-    printf("Concatenated: %s\n", multiPart);
-    printf("String with quotes: \"C Programming\"\n");
+    // Printing literals directly using format specifiers
+    printf("Integer literal: %d\n", 42);
+    printf("Float literal: %f\n", 3.14f);
+    printf("Character literal: %c\n", 'A');
+    printf("String literal: %s\n", "Hello, C!");
 
     return 0;
 }
 
+  
 # Output:
 
+<img width="607" height="367" alt="image" src="https://github.com/user-attachments/assets/d0e35de3-a030-4091-81f5-09df7a775c77" />
 
-<img width="428" height="457" alt="image" src="https://github.com/user-attachments/assets/ff16cc59-1c2b-4a24-9294-91056308ab8b" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -122,12 +83,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 int main() {
     // 2. Constant variable (allocated in memory with a type, read-only at runtime)
     const double radius = 5.0;
-
-    // Display both constant values
     printf("Macro constant PI: %.5f\n", PI);
     printf("Constant variable radius: %.2f\n", radius);
-
-    // Use both in a calculation
     double area = PI * radius * radius;
     printf("Area of circle: %.4f\n", area);
 
@@ -170,19 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 #include <stdio.h>
 
 int main() {
-    // 1. Integer type (whole numbers)
+    
     int age = 25;
-
-    // 2. Single-precision floating-point type (decimal numbers, ~6-7 digits precision)
     float temperature = 36.6f;
-
-    // 3. Double-precision floating-point type (decimal numbers, ~15 digits precision)
     double pi = 3.14159265358979;
-
-    // 4. Character type (single character stored as its ASCII integer value)
     char grade = 'A';
-
-    // Display values using corresponding format specifiers
     printf("--- Data Type Values ---\n");
     printf("int (age): %d\n", age);
     printf("float (temperature): %.2f\n", temperature);
